@@ -1,4 +1,6 @@
-#💫 About Me:
+💫 About Me:
+<h3 align="left">💫 About Me:</h3>
+<p align="left">
 <h1 align="center">Hi 👋, I'm Rehan Ansari</h1>
 <h3 align="center">Hello I'm Rehan Ansari. I'm currently learning MERN-Stack development and working on projects.</h3>
 
@@ -14,8 +16,8 @@
 
 - ⚡ Fun fact **I am Content Creator**
 
-#🌐 Socials:
-<h3 align="left">Connect with me:</h3>
+
+<h3 align="left">🌐 Socials:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/rehan-ansari-42a616314" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rehan-ansari-42a616314" height="30" width="40" /></a>
 <a href="https://instagram.com/rehan_7411ansari" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rehan_7411ansari" height="30" width="40" /></a>
