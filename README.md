@@ -11,8 +11,6 @@
 
 - 💬 Ask me about **Full Stack dev**
 
-- 📫 How to reach me **rehanansari21a@gmail.com**
-
 - ⚡ Fun fact **I am Content Creator**
 
 <h3 align="left">Connect with me:</h3>
