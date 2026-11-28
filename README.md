@@ -1,4 +1,4 @@
-💫 About Me:
+
 <h3 align="left">💫 About Me:</h3>
 <p align="left">
 <h1 align="center">Hi 👋, I'm Rehan Ansari</h1>
