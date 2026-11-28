@@ -1,5 +1,6 @@
+💫 About Me:
 <h1 align="center">Hi 👋, I'm Rehan Ansari</h1>
-<h3 align="center">Hello I'm Rehan Ansari. I'm currently learning full stack development and working on projects.</h3>
+<h3 align="center">Hello I'm Rehan Ansari. I'm currently learning MERN-Stack development and working on projects.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=techfindev&label=Profile%20views&color=0e75b6&style=flat" alt="techfindev" /> </p>
 
@@ -9,7 +10,7 @@
 
 - 🌱 I’m currently learning **Data Science & AI/ML**
 
-- 💬 Ask me about **Full Stack dev**
+- 💬 Ask me about **MERN-Stack Dev**
 
 - ⚡ Fun fact **I am Content Creator**
 
